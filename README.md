@@ -12,8 +12,8 @@ Post Medium harian di-import dari aset yang hanya disimpan di repo dev.
 | Series | Selesai | Roadmap |
 |---|---|---|
 | Data Science · Advanced Level | 10/100 | [roadmap](Data%20Science%20-%20Advanced%20Level/README.md) |
-| Data Science · Intermediate Level | 0/0 | [roadmap](Data%20Science%20-%20Intermediate%20Level/README.md) |
-| Data Science · Beginner Level | 0/0 | [roadmap](Data%20Science%20-%20Beginner%20Level/README.md) |
+| Data Science · Intermediate Level | 0/100 | [roadmap](Data%20Science%20-%20Intermediate%20Level/README.md) |
+| Data Science · Beginner Level | 0/100 | [roadmap](Data%20Science%20-%20Beginner%20Level/README.md) |
 | Data Engineer · Beginner Level | 0/100 | [roadmap](Data%20Engineer%20-%20Beginner%20Level/README.md) |
 | Data Engineer · Intermediate Level | 0/100 | [roadmap](Data%20Engineer%20-%20Intermediate%20Level/README.md) |
 | Data Engineer · Advanced Level | 0/100 | [roadmap](Data%20Engineer%20-%20Advanced%20Level/README.md) |
